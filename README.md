@@ -80,6 +80,63 @@ Most academic CVs are static PDFs that get lost in the pile. This is an **always
 
 ---
 
+## Build and run this repository locally
+
+Use the existing lockfiles and pinned theme modules to preserve this site's appearance.
+
+| Tool | Version | Purpose |
+| :--- | :--- | :--- |
+| Hugo **Extended** | **0.162.1** (pinned in `hugoblox.yaml`) | Site rendering, image processing, and the Tailwind pipeline |
+| Go | **1.23.12** (in `.go-version`; modules declare a minimum of 1.19) | Download Hugo modules |
+| Node.js | **22.x** (in `.node-version`) | Hugo's Node permission model and Tailwind CSS CLI |
+| pnpm | **10.14.0** (in `package.json`) | Install the JavaScript dependencies reproducibly |
+| Git | 2.x | Resolve Hugo modules |
+
+`pnpm-lock.yaml` currently resolves Tailwind CSS/CLI 4.2.4, typography 0.5.19,
+Pagefind 1.5.2, and Preact 10.29.1. A separate Sass, PostCSS, Python, or Ruby
+installation is not required to build this site. Avoid Hugo 0.162.0: its empty-dictionary
+regression crashes the theme's publication-link renderer with `assignment to entry in nil map`.
+That regression is [fixed in 0.162.1](https://github.com/gohugoio/hugo/releases/tag/v0.162.1).
+
+Install [Hugo Extended 0.162.1](https://github.com/gohugoio/hugo/releases/tag/v0.162.1),
+[Go](https://go.dev/dl/), and [Node.js 22](https://nodejs.org/en/download), and ensure
+`hugo`, `go`, `node`, and `git` are on your `PATH`. Go is needed even when Hugo
+itself is already installed. The first build needs internet access for modules and
+remote images/embed metadata.
+
+From the repository root:
+
+```bash
+# Corepack uses the exact pnpm version declared in package.json.
+corepack pnpm install --frozen-lockfile
+go mod download all
+
+# Production output, including the Pagefind search index, goes into public/.
+corepack pnpm run build
+
+# Start the live-reloading development server.
+corepack pnpm run dev
+```
+
+Open <http://localhost:1313/>. Stop the server with `Ctrl+C`. Run the production
+build once before starting the server to make the search index available locally;
+rerun it after content changes when you want an updated search index. Hugo itself
+live reloads content and styles. `hugo server --disableFastRender` is the equivalent
+server command. If pnpm is already installed, `pnpm` can replace `corepack pnpm`.
+
+For a production domain other than the configured example URL, supply the real URL:
+
+```bash
+hugo --gc --minify --baseURL https://YOUR-DOMAIN/
+corepack pnpm run pagefind
+```
+
+The GitHub Pages workflow supplies the deployment URL automatically. Generated
+`public/`, `resources/`, and `node_modules/` files are ignored by Git; keep `go.sum`
+and `pnpm-lock.yaml` with the source. CI and Netlify use frozen lockfile installs.
+The development container builds the same toolchain from the public Node and Go
+images, rather than requiring access to a HugoBlox container registry image.
+
 ## 🚀 Get Started
 
 ### Step 1: Deploy Your Site

@@ -1,8 +1,5 @@
 name: Build
 
-env:
-  NODE_VERSION: '22'
-
 on:
   # Standalone trigger for PR validation
   pull_request:
@@ -42,7 +39,13 @@ jobs:
     - name: Setup Node.js
       uses: actions/setup-node@v6
       with:
-        node-version: ${{ env.NODE_VERSION }}
+        node-version-file: .node-version
+
+    - name: Setup Go
+      uses: actions/setup-go@v6
+      with:
+        go-version-file: .go-version
+        cache-dependency-path: go.sum
 
     - name: Setup pnpm
       if: hashFiles('package.json') != ''
@@ -65,7 +68,7 @@ jobs:
         VERSION=$(yq '.build.hugo_version // ""' hugoblox.yaml 2>/dev/null | grep -v '^null$' || true)
         
         # Fallback to a known stable version if not specified
-        DEFAULT_VERSION="0.161.1"
+        DEFAULT_VERSION="0.162.1"
         VERSION=${VERSION:-$DEFAULT_VERSION}
         
         # Validate version format (basic check)
@@ -82,7 +85,7 @@ jobs:
         # Install Tailwind CLI if package.json exists
         if [ -f "package.json" ]; then
           echo "Installing Tailwind dependencies..."
-          pnpm install --no-frozen-lockfile || npm install
+          pnpm install --frozen-lockfile
         fi
 
     - name: Verify Tailwind CSS dependency
@@ -101,13 +104,12 @@ jobs:
         hugo-version: ${{ env.HUGO_VERSION }}
         extended: true
 
-    # Cache dependencies (Go modules, node_modules) - stable, rarely changes
+    # Go modules are cached by setup-go; never restore node_modules over a fresh install.
+    # Cache Hugo's downloaded resources separately.
     - uses: actions/cache@v5
       with:
         path: |
           /tmp/hugo_cache_runner/
-          node_modules/
-          modules/*/node_modules/
         key: ${{ runner.os }}-hugo-deps-${{ hashFiles('**/go.mod', '**/package-lock.json',
           '**/pnpm-lock.yaml') }}
         restore-keys: |
@@ -138,7 +140,7 @@ jobs:
       run: |
         # Check if site uses Pagefind search
         if [ -f "package.json" ] && grep -q "pagefind" package.json; then
-          pnpm run pagefind || npx pagefind --site "public"
+          pnpm run pagefind
         fi
 
     - name: Upload artifact
