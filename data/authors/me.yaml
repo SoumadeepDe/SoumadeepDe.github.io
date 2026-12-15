@@ -15,86 +15,229 @@ status:
 role: "Ph.D. Researcher in Materials Science and Engineering"
 bio: "Soumadeep De is a Ph.D. researcher in Materials Science and Engineering at Norfolk State University, with a master's degree in Electronics Engineering. His research spans embedded systems, wireless sensor networks, wearable healthcare technologies, functional materials, and embedded artificial intelligence (AI).  His work focuses on developing intelligent, energy-efficient sensing systems by integrating materials science, electronics, and wireless communication. His research contributions include peer-reviewed publications, pending patent applications, and technology commercialization through the NSF I-Corps program. "
 affiliations:
-  - name: "Meta AI"
-    url: "https://ai.meta.com/"
+  - name: "Norfolk State University"
+    url: "https://www.nsu.edu/"
 links:
   - icon: "at-symbol"
-    url: "mailto:alex.johnson@example.com"
+    url: "de.soumadeep2023@gmail.com"
     label: "E-mail Me"
-  - icon: "brands/x"
-    url: "https://x.com/example"
   - icon: "brands/github"
-    url: "https://github.com/example"
+    url: "https://github.com/SoumadeepDe"
   - icon: "brands/linkedin"
-    url: "https://www.linkedin.com/in/example/"
+    url: "https://www.linkedin.com/in/soumadeep-de-870a77119/"
   - icon: "academicons/google-scholar"
-    url: "https://scholar.google.com/citations?user=example"
+    url: "https://scholar.google.com/citations?user=ycWjaksAAAAJ&hl=en"
   - icon: "academicons/orcid"
-    url: "https://orcid.org/0000-0002-1825-0097"
+    url: "https://orcid.org/my-orcid?orcid=0009-0000-4003-9397"
 interests:
-  - "Large Language Models"
-  - "Computer Vision"
-  - "Reinforcement Learning"
-  - "AI Ethics"
+  - "Embedded Systems and Low-Power Electronics"
+  - "Wireless Communication and IoT"
+  - "Wearable Biomedical Sensors"
+  - "Embedded Artificial Intelligence"
+  - "Functional Materials and Semiconductor Devices"
+  - "Plasma-Assisted Additive Manufacturing"
+  - "Power Electronics and Control Systems"
+
 education:
-  - degree: "PhD Computer Science"
-    institution: "Stanford University"
-    start: "2015-09-01"
-    end: "2019-06-30"
-    summary: "Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.\n"
-    button:
-      text: "Download dissertation"
-      url: "/resume.pdf"
-      icon: "hero/arrow-down-tray"
-  - degree: "MS Computer Science"
-    institution: "Carnegie Mellon University"
-    start: "2013-09-01"
-    end: "2015-05-31"
-  - degree: "BS Computer Science"
-    institution: "MIT"
-    start: "2009-09-01"
-    end: "2013-05-31"
+  - degree: "Ph.D. in Materials Science and Engineering"
+    institution: "Norfolk State University"
+    start: "2025-07-01"
+    end: "2028-08-01"
+    summary: "Ongoing doctoral research in functional materials, semiconductor devices, and intelligent sensing systems. Expected graduation: August 2028."
+
+  - degree: "M.S. in Electrical and Electronics Engineering"
+    institution: "Norfolk State University"
+    start: "2023-08-01"
+    end: "2025-07-01"
+    summary: "GPA: 3.968/4.0. Research focused on embedded systems, wireless communication, and intelligent wearable sensing technologies."
+
+  - degree: "B.Tech. in Electrical and Electronics Engineering"
+    institution: "Manipal Institute of Technology"
+    start: "2014-08-01"
+    end: "2018-08-01"
+    summary: "Evaluated GPA: 3.94/4.0."
+
 experience:
-  - role: "Senior AI Research Scientist"
-    org: "Meta AI"
-    start: "2020-01-01"
-    summary: "Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.\n"
-    button:
-      text: "View portfolio"
-      url: "/"
-      icon: "hero/arrow-down-tray"
-  - role: "AI Research Intern"
-    org: "OpenAI"
-    start: "2019-06-01"
-    end: "2019-12-31"
-    summary: "Worked on GPT-3 scaling. Co-authored paper on prompt engineering.\n"
+  - role: "Co-Founder"
+    org: "MedSignal Technologies LLC"
+    start: "2026-12-01"
+    summary: "University research commercialization in wearable biomedical sensing and remote healthcare monitoring."
+
+  - role: "Graduate Research and Teaching Assistant"
+    org: "Norfolk State University"
+    start: "2023-08-01"
+    summary: "Research in embedded systems, wireless sensor networks, wearable healthcare technologies, functional materials, and embedded AI."
+
+  - role: "Research Intern"
+    org: "Space Foundry Inc."
+    start: "2025-01-01"
+    end: "2025-06-01"
+    summary: "Development of intelligent atomization systems, embedded control, and sensing technologies for plasma-assisted additive manufacturing."
+
+  - role: "Project Engineer - HVDC Filter Design"
+    org: "Hitachi Energy"
+    start: "2022-12-01"
+    end: "2023-07-01"
+    summary: "Filter design for high-voltage direct current (HVDC) transmission systems."
+
+  - role: "Electrical Component Engineer / Systems Application Engineer"
+    org: "GE Power Conversion"
+    start: "2018-11-01"
+    end: "2022-12-01"
+    summary: "Variable-speed drive system design, power quality analysis, electrical component engineering, system-level simulation, and engineering software development."
+
+  - role: "Graduate Engineering Trainee"
+    org: "Reliance Industries Limited"
+    start: "2018-07-01"
+    end: "2018-09-01"
+    summary: "Electrical maintenance engineering in an industrial environment."
+
+  - role: "Engineering Intern"
+    org: "GE Power Conversion"
+    start: "2017-12-01"
+    end: "2018-06-01"
+    summary: "Converter filter design, rotating machine diagnostics, grounding analysis, torque pulsation, and variable-speed drive system studies."
+
+  - role: "Engineering Intern"
+    org: "Bharat Heavy Electricals Limited"
+    start: "2017-04-01"
+    end: "2017-05-01"
+    summary: "Simulation of a three-level grid-connected solar inverter."
+
 skills:
-  - name: "Technical Skills"
+  - name: "Embedded Systems and Electronics"
     items:
+      - label: "Embedded C/C++"
+        level: 5
+      - label: "Microcontroller Programming"
+        level: 5
+      - label: "PCB and Circuit Design"
+        level: 5
+      - label: "Low-Power Embedded Systems"
+        level: 5
+      - label: "Embedded AI"
+        level: 4
+
+  - name: "Communication and Networking"
+    items:
+      - label: "LoRa and LPWAN"
+        level: 5
+      - label: "Bluetooth Low Energy"
+        level: 5
+      - label: "Wireless Sensor Networks"
+        level: 5
+      - label: "CAN and CANopen"
+        level: 4
+      - label: "SPI, I2C, UART and RS-485"
+        level: 5
+
+  - name: "Power and Control Engineering"
+    items:
+      - label: "Power Electronics"
+        level: 5
+      - label: "Power Systems"
+        level: 5
+      - label: "HVDC Filter Design"
+        level: 4
+      - label: "Variable-Speed Drive Systems"
+        level: 5
+      - label: "Control Systems Design"
+        level: 4
+
+  - name: "Programming and Software"
+    items:
+      - label: "C/C++"
+        level: 5
       - label: "Python"
         level: 5
-      - label: "Machine Learning"
+      - label: "MATLAB"
         level: 5
-      - label: "Cloud Computing"
+      - label: "Java and MySQL"
         level: 4
-  - name: "Research & Communication"
+      - label: "VB.NET and VBA"
+        level: 4
+      - label: "Linux and Git"
+        level: 4
+
+  - name: "Engineering Tools"
     items:
-      - label: "Academic Writing"
+      - label: "MATLAB Simulink"
         level: 5
-      - label: "Conference Presentations"
+      - label: "PLECS"
+        level: 5
+      - label: "PSpice"
         level: 4
-      - label: "Grant Proposals"
+      - label: "AutoCAD"
         level: 4
+      - label: "LabVIEW"
+        level: 4
+
+  - name: "Materials Science and Sensors"
+    items:
+      - label: "Functional Materials"
+        level: 4
+      - label: "Semiconductor Devices"
+        level: 4
+      - label: "Wearable Biomedical Sensors"
+        level: 5
+      - label: "Electrochemical Sensing"
+        level: 4
+      - label: "Plasma-Assisted Manufacturing"
+        level: 4
+
+  - name: "Research and Professional Skills"
+    items:
+      - label: "Scientific Research"
+        level: 5
+      - label: "Academic Writing and LaTeX"
+        level: 5
+      - label: "Scientific Peer Review"
+        level: 5
+      - label: "Technical Presentations"
+        level: 5
+      - label: "Grant Proposal Development"
+        level: 4
+      - label: "Technology Commercialization"
+        level: 4
+
 languages:
   - name: "English"
     level: 5
-    label: "Native"
-  - name: "Spanish"
-    level: 4
     label: "Fluent"
+
 awards:
-  - title: "Best Paper Award"
-    awarder: "NeurIPS"
-    date: "2022-12-01"
-    summary: "Awarded for groundbreaking work on efficient training of large models."
+  - title: "NSF I-Corps Program Completion Certificate"
+    awarder: "National Science Foundation"
+    date: "2026-06-01"
+    summary: "Completed the National I-Corps program with 108 customer discovery interviews focused on the commercialization of intelligent wearable healthcare technology."
+    icon: "hero/academic-cap"
+
+  - title: "Oral Presentation Prize"
+    awarder: "American Chemical Society"
+    date: "2025-04-01"
+    summary: "COMP Virtual Asia-Pacific Graduate Student Symposium, ACS Spring 2025."
+    icon: "hero/trophy"
+
+  - title: "Deliver With Focus"
+    awarder: "GE Power Conversion"
+    date: "2021-05-01"
+    summary: "Recognized for software development contributions to the standalone implementation of the CASYS configurator."
+    icon: "hero/trophy"
+
+  - title: "Impactful Early Career"
+    awarder: "GE Power Conversion"
+    date: "2019-11-01"
+    summary: "Recognized for contributions to global engineering projects, power quality studies, system design, and engineering software development."
+    icon: "hero/trophy"
+
+  - title: "Impact Award"
+    awarder: "GE Power Conversion"
+    date: "2019-08-01"
+    summary: "Recognized for developing a project documentation tracking tool deployed in France."
+    icon: "hero/trophy"
+
+  - title: "Impact Award"
+    awarder: "GE Power Conversion"
+    date: "2018-07-01"
+    summary: "Recognized for technical contributions and problem-solving during an engineering internship."
     icon: "hero/trophy"
