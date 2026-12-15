@@ -134,56 +134,55 @@ skills:
   - name: "Power and Control Engineering"
     items:
       - label: "Power Electronics"
-        level: 5
+        level: 4
       - label: "Power Systems"
-        level: 5
+        level: 3
       - label: "HVDC Filter Design"
-        level: 4
+        level: 3
       - label: "Variable-Speed Drive Systems"
-        level: 5
-      - label: "Control Systems Design"
         level: 4
+      - label: "Control Systems Design"
+        level: 3
 
   - name: "Programming and Software"
     items:
       - label: "C/C++"
         level: 5
       - label: "Python"
-        level: 5
+        level: 4
       - label: "MATLAB"
         level: 5
       - label: "Java and MySQL"
         level: 4
       - label: "VB.NET and VBA"
-        level: 4
+        level: 3
       - label: "Linux and Git"
-        level: 4
+        level: 3
 
   - name: "Engineering Tools"
     items:
       - label: "MATLAB Simulink"
-        level: 5
+        level: 4
       - label: "PLECS"
-        level: 5
+        level: 4
       - label: "PSpice"
-        level: 4
+        level: 3
       - label: "AutoCAD"
-        level: 4
-      - label: "LabVIEW"
-        level: 4
+        level: 3
+
 
   - name: "Materials Science and Sensors"
     items:
       - label: "Functional Materials"
-        level: 4
+        level: 3
       - label: "Semiconductor Devices"
-        level: 4
+        level: 3
       - label: "Wearable Biomedical Sensors"
-        level: 5
+        level: 3
       - label: "Electrochemical Sensing"
-        level: 4
+        level: 1
       - label: "Plasma-Assisted Manufacturing"
-        level: 4
+        level: 3
 
   - name: "Research and Professional Skills"
     items:
@@ -196,9 +195,9 @@ skills:
       - label: "Technical Presentations"
         level: 5
       - label: "Grant Proposal Development"
-        level: 4
+        level: 3
       - label: "Technology Commercialization"
-        level: 4
+        level: 2
 
 languages:
   - name: "English"
@@ -210,7 +209,7 @@ languages:
   - name: "Bengali"
     level: 5
     label: "Fluent"
-    
+
 awards:
   - title: "NSF I-Corps Program Completion Certificate"
     awarder: "National Science Foundation"
