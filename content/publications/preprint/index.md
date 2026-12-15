@@ -81,4 +81,4 @@ channel-occupancy constraints.
 
 The [source code, firmware, and experimental scripts](https://github.com/SoumadeepDe/SX1276_LoRa)
 are publicly available. Supplementary material is available with the
-[published article](https://doi.org/10.1109/OJCOMS.2026.3679178).
+[published article](https://doi.org/10.1109/OJCOMS.2026.3679178/mm1).
