@@ -105,99 +105,50 @@ experience:
     summary: "Simulation of a three-level grid-connected solar inverter."
 
 skills:
-  - name: "Embedded Systems and Electronics"
+  - name: "Embedded Systems & IoT"
     items:
-      - label: "Embedded C/C++"
+      - label: "Embedded C/C++ & Microcontrollers"
         level: 5
-      - label: "Microcontroller Programming"
+      - label: "PCB & Circuit Design"
         level: 5
-      - label: "PCB and Circuit Design"
-        level: 5
-      - label: "Low-Power Embedded Systems"
+      - label: "LoRa & Bluetooth LE"
         level: 5
       - label: "Embedded AI"
         level: 4
 
-  - name: "Communication and Networking"
+  - name: "Electrical Engineering"
     items:
-      - label: "LoRa and LPWAN"
-        level: 5
-      - label: "Bluetooth Low Energy"
-        level: 5
-      - label: "Wireless Sensor Networks"
-        level: 5
-      - label: "CAN and CANopen"
+      - label: "Power Electronics & Power Systems"
         level: 4
-      - label: "SPI, I2C, UART and RS-485"
+      - label: "Control Systems & Drives"
+        level: 4
+      - label: "MATLAB, Simulink & PLECS"
         level: 5
+      - label: "Python & Software Development"
+        level: 4
 
-  - name: "Power and Control Engineering"
+  - name: "Research & Development"
     items:
-      - label: "Power Electronics"
-        level: 4
-      - label: "Power Systems"
-        level: 3
-      - label: "HVDC Filter Design"
-        level: 3
-      - label: "Variable-Speed Drive Systems"
-        level: 4
-      - label: "Control Systems Design"
-        level: 3
-
-  - name: "Programming and Software"
-    items:
-      - label: "C/C++"
-        level: 5
-      - label: "Python"
-        level: 4
-      - label: "MATLAB"
-        level: 5
-      - label: "Java and MySQL"
-        level: 4
-      - label: "VB.NET and VBA"
-        level: 3
-      - label: "Linux and Git"
-        level: 3
-
-  - name: "Engineering Tools"
-    items:
-      - label: "MATLAB Simulink"
-        level: 4
-      - label: "PLECS"
-        level: 4
-      - label: "PSpice"
-        level: 3
-      - label: "AutoCAD"
-        level: 3
-
-
-  - name: "Materials Science and Sensors"
-    items:
-      - label: "Functional Materials"
-        level: 3
-      - label: "Semiconductor Devices"
+      - label: "Functional Materials & Semiconductors"
         level: 3
       - label: "Wearable Biomedical Sensors"
-        level: 3
-      - label: "Electrochemical Sensing"
-        level: 1
-      - label: "Plasma-Assisted Manufacturing"
-        level: 3
-
-  - name: "Research and Professional Skills"
-    items:
-      - label: "Scientific Research"
+        level: 4
+      - label: "Scientific Research & Writing"
         level: 5
-      - label: "Academic Writing and LaTeX"
-        level: 5
-      - label: "Scientific Peer Review"
-        level: 5
-      - label: "Technical Presentations"
-        level: 5
-      - label: "Grant Proposal Development"
-        level: 3
       - label: "Technology Commercialization"
-        level: 2
+        level: 4
+
+  - name: "Hobbies"
+    items:
+      - label: "Cycling"
+        icon: "hero/heart"
+      - label: "Running"
+        icon: "hero/heart"
+      - label: "Hiking"
+        icon: "hero/globe-alt"
+      - label: "Automotive DIY & Maintenance"
+        icon: "hero/wrench-screwdriver"
+
 
 languages:
   - name: "English"
