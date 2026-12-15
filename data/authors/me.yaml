@@ -204,7 +204,13 @@ languages:
   - name: "English"
     level: 5
     label: "Fluent"
-
+  - name: "Hindi"
+    level: 5
+    label: "Fluent"
+  - name: "Bengali"
+    level: 5
+    label: "Fluent"
+    
 awards:
   - title: "NSF I-Corps Program Completion Certificate"
     awarder: "National Science Foundation"
