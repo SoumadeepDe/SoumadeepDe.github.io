@@ -9,20 +9,15 @@ date: 2026-03-30
 publishDate: 2017-01-01T00:00:00Z
 publication_types:
   - article
-peer_reviewed: false
+peer_reviewed: true
 open_access: true
 license: CC-BY-4.0
 funding:
-  - funder: Wellcome Trust
-    grant: WT-219123/Z/19/Z
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere
-  tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin
-  condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus
-  urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci,
-  mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in
-  dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum
-  arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla
-  eleifend gravida.
+  - funder: National Science Foundation (NSF)
+    grant: 2318546, 2209139
+  - funder: Battelle Savannah River Alliance (BSRA) 
+    grant: 800002031
+abstract: Low-Power Wide-Area Network technologies such as LoRa offer long-range connectivity at extremely low data rates, making the transmission of large payloads, such as images, prohibitively slow when using a single transceiver. Beyond compression and protocol-level optimizations, a natural approach to increasing throughput is to partition the payload and transmit it concurrently over multiple LoRa radios operating on distinct frequencies. This paper investigates the scalability of such hardware-level parallelism under FCC dwell-time regulations in the US902–928 MHz ISM band. We develop a regulatory-aware analytical model that captures the interaction between packet time-on-air, frequency hopping, and the FCC 20 s channel-occupancy constraint, and use it to characterize how transmission latency scale with the number of parallel radios. To validate the model, we implement a multi-radio LoRa system using synchronized transceivers. The experimental results closely match the analytical predictions, with less than 2% deviation, and further reveal how energy consumption scales with the degree of parallelism. These findings highlight how FCC dwell-time limits fundamentally shape the scalability of parallel LoRa transmission and provide practical design guidance for regulation-compliant, high-throughput LoRa systems.
 summary: This study investigates the scalability, latency, and energy
   consumption of parallel LoRa transmissions under FCC dwell-time constraints,
   validating an analytical model with less than 2% deviation.
