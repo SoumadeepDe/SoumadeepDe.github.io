@@ -137,6 +137,21 @@ and `pnpm-lock.yaml` with the source. CI and Netlify use frozen lockfile install
 The development container builds the same toolchain from the public Node and Go
 images, rather than requiring access to a HugoBlox container registry image.
 
+## GitHub Pages deployment
+
+In **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**.
+Publishing the root of `main` as a branch runs Jekyll on the source files and can
+display this README instead of the Hugo website.
+
+Every push to `main` runs `.github/workflows/deploy.yml`: it gets the Pages URL,
+calls the reusable Hugo build with the pinned toolchain, generates the Pagefind
+index, and uploads `public/` as the `hugo-public` artifact. Deployment waits for
+that build and publishes only that artifact to the `github-pages` environment.
+The build checks that `public/index.html` exists and adds `.nojekyll` before
+uploading. Pull requests run the build without requiring Pages configuration or
+deployment permissions. You can also redeploy from the workflow's **Run workflow**
+button in the Actions tab.
+
 ## 🚀 Get Started
 
 ### Step 1: Deploy Your Site

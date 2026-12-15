@@ -6,6 +6,12 @@ on:
     branches: ['main']
   # Reusable workflow trigger - called by deploy.yml
   workflow_call:
+    inputs:
+      base-url:
+        description: 'Production URL supplied by the Pages deployment workflow'
+        type: string
+        required: false
+        default: ''
     outputs:
       artifact-id:
         description: 'The ID of the uploaded artifact'
@@ -28,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
-      artifact-id: ${{ steps.upload.outputs.artifact-id }}
+      artifact-id: ${{ steps.upload.outputs.artifact_id }}
     steps:
     - name: Checkout
       uses: actions/checkout@v6
@@ -124,17 +130,17 @@ jobs:
         restore-keys: |
           ${{ runner.os }}-hugo-resources-
 
-    - name: Setup Pages
-      id: pages
-      uses: actions/configure-pages@v5
-
     - name: Build with Hugo
       env:
         HUGO_ENVIRONMENT: production
+        PAGES_BASE_URL: ${{ inputs.base-url }}
         HUGO_BLOX_LICENSE: ${{ secrets.HUGO_BLOX_LICENSE }}
       run: |
-        echo "Hugo Cache Dir: $(hugo config | grep cachedir)"
-        hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+        args=(--gc --minify --destination public)
+        if [ -n "$PAGES_BASE_URL" ]; then
+          args+=(--baseURL "${PAGES_BASE_URL%/}/")
+        fi
+        hugo "${args[@]}"
 
     - name: Generate Pagefind search index (if applicable)
       run: |
@@ -143,8 +149,14 @@ jobs:
           pnpm run pagefind
         fi
 
-    - name: Upload artifact
+    - name: Verify generated site
+      run: |
+        test -s public/index.html
+        touch public/.nojekyll
+
+    - name: Upload Hugo site artifact
       id: upload
       uses: actions/upload-pages-artifact@v4
       with:
+        name: hugo-public
         path: ./public
