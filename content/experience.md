@@ -22,6 +22,9 @@ sections:
     content:
       title: Skills & Hobbies
       username: me
+    design:
+      columns: 2
+      css_class: skills-hobbies
   - block: resume-awards
     content:
       title: Awards

@@ -66,6 +66,8 @@ hugoblox:
 links:
   - type: pdf
     url: https://doi.org/10.1109/JIOT.2025.3588064
+  - type: code
+    url: https://github.com/SoumadeepDe/LoRa-Peer-To-Peer-Communication---Image-transmission
 image:
   caption: 'IEEE Internet of Things Journal (2025).'
   focal_point: Top
