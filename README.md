@@ -147,8 +147,8 @@ Every push to `main` runs `.github/workflows/deploy.yml`: it gets the Pages URL,
 calls the reusable Hugo build with the pinned toolchain, generates the Pagefind
 index, and uploads `public/` as the `hugo-public` artifact. Deployment waits for
 that build and publishes only that artifact to the `github-pages` environment.
-The build checks that `public/index.html` exists and adds `.nojekyll` before
-uploading. Pull requests run the build without requiring Pages configuration or
+The build checks that `public/index.html` exists before uploading. Pull requests
+run the build without requiring Pages configuration or
 deployment permissions. You can also redeploy from the workflow's **Run workflow**
 button in the Actions tab.
 

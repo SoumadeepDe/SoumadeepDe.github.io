@@ -150,9 +150,7 @@ jobs:
         fi
 
     - name: Verify generated site
-      run: |
-        test -s public/index.html
-        touch public/.nojekyll
+      run: test -s public/index.html
 
     - name: Upload Hugo site artifact
       id: upload
