@@ -1,102 +1,84 @@
 ---
-title: "An example journal article"
+title: "Scalable Parallel Transmission in LoRa Networks: A Regulatory-Aware Analysis"
 authors:
-- me
-- Robert Ford
-author_notes:
-- "Equal contribution"
-- "Equal contribution"
-date: "2015-09-01T00:00:00Z"
-
-# Schedule page publish date (NOT publication's date).
-publishDate: "2017-01-01T00:00:00Z"
-
-# Publication type.
-# Accepts a single type but formatted as a YAML list (for Hugo requirements).
-# Enter a publication type from the CSL standard.
-publication_types: ["article-journal"]
-
-# Publication metadata — structured fields used by citation styles and BibTeX export.
+  - me
+  - Santosh Joshi
+  - Himanshu Upadhyay
+  - Renny Fernandez
+date: '2026-03-30'
+publication_types:
+  - article-journal
 publication:
-  name: "Journal of Source Themes"
-  volume: 1
-  issue: 1
-
+  name: "IEEE Open Journal of the Communications Society"
+  short_name: "IEEE OJCOMS"
+  volume: 7
+  pages: "3155-3167"
+  publisher: "IEEE"
 peer_reviewed: true
 open_access: true
 license: CC-BY-4.0
-
-# Awards, honors, and recognitions. Surfaced as badges on the page and in listings.
-# Note: a Test of Time award years after publication uses an explicit `date` that differs from the page date.
-awards:
-  - name: "Test of Time Award"
-    level: winner
-    date: "2025"
-    note: "Awarded for sustained impact 10 years after publication."
-  - name: "Editor's Choice"
-    level: featured
-
 funding:
-  - funder: "National Science Foundation"
-    grant: "NSF-1234567"
-
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
-
-# Summary. An optional shortened abstract.
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum.
-
+  - funder: National Science Foundation
+    grant: '2318546'
+  - funder: Division of Research, Innovation, Synergies, and Education (RISE)
+    grant: '2209139'
+  - funder: Battelle Savannah River Alliance (BSRA)
+    grant: '800002031'
+abstract: >-
+  Low-Power Wide-Area Network technologies such as LoRa offer long-range
+  connectivity at extremely low data rates, making the transmission of large
+  payloads, such as images, prohibitively slow when using a single transceiver.
+  Beyond compression and protocol-level optimizations, a natural approach to
+  increasing throughput is to partition the payload and transmit it concurrently
+  over multiple LoRa radios operating on distinct frequencies. This paper
+  investigates the scalability of such hardware-level parallelism under FCC
+  dwell-time regulations in the US902–928 MHz ISM band. We develop a
+  regulatory-aware analytical model that captures the interaction between packet
+  time-on-air, frequency hopping, and the FCC 20 s channel-occupancy constraint,
+  and use it to characterize how transmission latency scale with the number of
+  parallel radios. To validate the model, we implement a multi-radio LoRa system
+  using synchronized transceivers. The experimental results closely match the
+  analytical predictions, with less than 2% deviation, and further reveal how
+  energy consumption scales with the degree of parallelism. These findings
+  highlight how FCC dwell-time limits fundamentally shape the scalability of
+  parallel LoRa transmission and provide practical design guidance for
+  regulation-compliant, high-throughput LoRa systems.
+summary: >-
+  A regulatory-aware analysis of parallel LoRa transmission in the US902–928 MHz
+  band, showing how FCC dwell-time constraints limit scalability and validating
+  the analytical model with less than 2% experimental deviation.
 tags:
-- Source Themes
-featured: false
-
+  - LoRa
+  - parallel transmission
+  - scalability limits
+  - FCC dwell-time regulation
+  - frequency hopping
+  - low-power wide-area networks
+featured: true
 hugoblox:
   ids:
-    arxiv: 1512.04133v1
-
+    doi: 10.1109/OJCOMS.2026.3679178
 links:
   - type: pdf
-    url: http://arxiv.org/pdf/1512.04133v1
+    url: paper.pdf
   - type: code
-    url: https://github.com/HugoBlox/kit
-  - type: dataset
-    url: ""
-  - type: poster
-    url: ""
-  - type: project
-    url: ""
-  - type: slides
-    url: https://www.slideshare.net/
-  - type: source
-    url: ""
-  - type: video
-    url: ""
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
+    url: https://github.com/SoumadeepDe/SX1276_LoRa
 image:
-  caption: 'Image credit: [**Unsplash**](https://unsplash.com/photos/jdD8gXaTZsc)'
-  focal_point: ""
+  caption: 'Published article, IEEE Open Journal of the Communications Society (2026). CC BY 4.0.'
+  focal_point: Top
   preview_only: false
-
-# Associated Projects (optional).
-#   Associate this publication with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `internal-project` references `content/projects/internal-project/index.md`.
-#   Otherwise, set `projects: []`.
 projects: []
-
-# Slides (optional).
-#   Associate this publication with Markdown slides.
-#   Simply enter your slide deck's filename without extension.
-#   E.g. `slides: "example"` references `content/slides/example/index.md`.
-#   Otherwise, set `slides: ""`.
-slides: ""
+slides: ''
 ---
 
-> [!NOTE]
-> Click the *Cite* button above to demo the feature to enable visitors to import publication metadata into their reference management software.
+Published in *IEEE Open Journal of the Communications Society*, volume 7,
+pages 3155–3167, on March 30, 2026.
 
-> [!NOTE]
-> Create your slides in Markdown - click the *Slides* button to check out the example.
+This study combines a regulatory-aware analytical model with a synchronized
+multi-radio LoRa implementation to examine transmission latency, energy
+consumption, and the practical limits of hardware parallelism under FCC
+channel-occupancy constraints.
 
-Add the publication's **full text** or **supplementary notes** here. You can use rich formatting such as including [code, math, and images](https://docs.hugoblox.com/content/writing-markdown-latex/).
+The [source code, firmware, and experimental scripts](https://github.com/SoumadeepDe/SX1276_LoRa)
+are publicly available. Supplementary material is available with the
+[published article](https://doi.org/10.1109/OJCOMS.2026.3679178/mm1).
