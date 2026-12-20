@@ -13,13 +13,17 @@ postnominals:
 status:
   icon: "⚡"
 role: "Ph.D. Researcher in Materials Science and Engineering"
-bio: "Soumadeep De is a Ph.D. researcher in Materials Science and Engineering at Norfolk State University, with a master's degree in Electronics Engineering. His research spans embedded systems, wireless sensor networks, wearable healthcare technologies, functional materials, and embedded artificial intelligence (AI).  His work focuses on developing intelligent, energy-efficient sensing systems by integrating materials science, electronics, and wireless communication. His research contributions include peer-reviewed publications, pending patent applications, and technology commercialization through the NSF I-Corps program. "
+bio: >-
+  I’m a Ph.D. student in Materials Science and Engineering at Norfolk State University.
+  I design wearable sensors that can analyze measurements locally and share data over low-power wireless links.
+  My master’s research focused on smart bandages for wound monitoring. Today I also work on the electronics that control how we print sensors on flexible materials.
+  Before graduate school, I designed high-voltage filters at Hitachi Energy and developed engineering software for industrial drives at GE Power Conversion.
 affiliations:
   - name: "Norfolk State University"
     url: "https://www.nsu.edu/"
 links:
   - icon: "at-symbol"
-    url: "de.soumadeep2023@gmail.com"
+    url: "mailto:s.de@spartans.nsu.edu"
     label: "E-mail Me"
   - icon: "brands/github"
     url: "https://github.com/SoumadeepDe"
@@ -28,7 +32,7 @@ links:
   - icon: "academicons/google-scholar"
     url: "https://scholar.google.com/citations?user=ycWjaksAAAAJ&hl=en"
   - icon: "academicons/orcid"
-    url: "https://orcid.org/my-orcid?orcid=0009-0000-4003-9397"
+    url: "https://orcid.org/0009-0000-4003-9397"
 interests:
   - "Embedded Systems and Low-Power Electronics"
   - "Wireless Communication and IoT"
@@ -41,18 +45,18 @@ interests:
 education:
   - degree: "Ph.D. in Materials Science and Engineering"
     institution: "Norfolk State University"
-    start: "2025-07-01"
+    start: "2025-08-01"
     end: "2028-08-01"
     summary: "Ongoing doctoral research in functional materials, semiconductor devices, and intelligent sensing systems. Expected graduation: August 2028."
 
-  - degree: "M.S. in Electrical and Electronics Engineering"
+  - degree: "M.S. in Electronics Engineering"
     institution: "Norfolk State University"
     start: "2023-08-01"
-    end: "2025-07-01"
-    summary: "GPA: 3.968/4.0. Research focused on embedded systems, wireless communication, and intelligent wearable sensing technologies."
+    end: "2025-08-01"
+    summary: "GPA: 3.968/4.0. Thesis: Robust Smart Bandage Networks Enabled by Distributed Machine Learning and BLE Technology."
 
   - degree: "B.Tech. in Electrical and Electronics Engineering"
-    institution: "Manipal Institute of Technology"
+    institution: "Manipal Institute of Technology, Manipal University"
     start: "2014-08-01"
     end: "2018-08-01"
     summary: "Evaluated GPA: 3.94/4.0."
@@ -66,25 +70,25 @@ experience:
   - role: "Graduate Research and Teaching Assistant"
     org: "Norfolk State University"
     start: "2023-08-01"
-    summary: "Research in embedded systems, wireless sensor networks, wearable healthcare technologies, functional materials, and embedded AI."
+    summary: "Develop wearable sensors and low-power wireless networks, support engineering labs, mentor students, and participate in STEM outreach."
 
-  - role: "Research Intern"
+  - role: "Process Development Intern"
     org: "Space Foundry Inc."
-    start: "2025-01-01"
+    start: "2024-12-01"
     end: "2025-06-01"
-    summary: "Development of intelligent atomization systems, embedded control, and sensing technologies for plasma-assisted additive manufacturing."
+    summary: "Designed and validated current-sensing circuits for piezoelectric atomizers. Integrated plasma printheads and worked with G-code and EtherCAT motion control."
 
   - role: "Project Engineer - HVDC Filter Design"
     org: "Hitachi Energy"
     start: "2022-12-01"
-    end: "2023-07-01"
+    end: "2023-06-01"
     summary: "Filter design for high-voltage direct current (HVDC) transmission systems."
 
-  - role: "Electrical Component Engineer / Systems Application Engineer"
+  - role: "Systems Engineer"
     org: "GE Power Conversion"
     start: "2018-11-01"
     end: "2022-12-01"
-    summary: "Variable-speed drive system design, power quality analysis, electrical component engineering, system-level simulation, and engineering software development."
+    summary: "Developed software for sizing medium-voltage drives and generating equipment specifications. Performed power-system studies for MV6000 and MV7000 drives."
 
   - role: "Graduate Engineering Trainee"
     org: "Reliance Industries Limited"

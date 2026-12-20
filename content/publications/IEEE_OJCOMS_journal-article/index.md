@@ -59,8 +59,6 @@ hugoblox:
   ids:
     doi: 10.1109/OJCOMS.2026.3679178
 links:
-  - type: pdf
-    url: paper.pdf
   - type: code
     url: https://github.com/SoumadeepDe/SX1276_LoRa
 image:

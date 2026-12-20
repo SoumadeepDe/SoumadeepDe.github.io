@@ -60,7 +60,7 @@ tags:
   - environment monitoring
   - surveillance systems
   - IoT
-featured: true
+featured: false
 hugoblox:
   ids:
     doi: 10.3390/s25237128

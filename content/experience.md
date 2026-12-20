@@ -33,4 +33,9 @@ sections:
     content:
       title: Languages
       username: me
+  - block: markdown
+    content:
+      title: Peer review
+      text: |-
+        As of November 2026, I had reviewed 24 journal manuscripts across 11 journals, including *Scientific Reports*, *Discover Internet of Things*, and *IEEE Sensors Journal*. I also reviewed two papers for the 2025 IEEE International Conference on Green Energy and Smart Systems.
 ---

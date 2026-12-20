@@ -6,7 +6,7 @@
 # Website name (set in params.yaml under hugoblox.branding.name)
 title: ''
 # Website URL
-baseURL: 'https://example.com/'
+baseURL: 'https://soumadeepde.github.io/'
 
 ############################
 ## LANGUAGE
@@ -36,11 +36,20 @@ build:
 enableGitInfo: false
 summaryLength: 30
 pagination:
-  pagerSize: 10
+  pagerSize: 25
 enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
-ignoreFiles: [".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
+# Keep the starter examples out of rendered pages and search.
+ignoreFiles:
+  - '/(blog|courses|events)/_index[.]md$'
+  - '/blog/(teach-courses|get-started|project-management|second-brain|data-visualization|notebook-onboarding)/'
+  - '/(courses/hugo-blox|events/example|slides/example)/'
+  - '/projects/(scikit|pytorch|pandas)/'
+  - '.ipynb_checkpoints$'
+  - '\.Rmd$'
+  - '\.Rmarkdown$'
+  - '_cache$'
 disableAliases: true
 outputs:
   home: [HTML, RSS, headers, redirects, backlinks]
